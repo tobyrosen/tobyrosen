@@ -10,10 +10,28 @@
 
 ## Current Projects
 
-- 🏢 **[Rosen Advertising](https://rosenadvertising.com/)** — US-facing legal marketing agency focused on PPC, SEO, content systems, and growth infrastructure for law firms.
-- 🤖 **[AI Tools for Legal](https://github.com/RosenAdvertising)** — Practical AI utilities for legal marketing strategy, workflow automation, and campaign operations.
-- 🧠 **[legal-ppc-skill](https://github.com/tobyrosen/legal-ppc-skill)** — Claude Skill for legal PPC analysis, campaign review, and agency workflows.
-- 📐 **[brand-guide-schema](https://github.com/tobyrosen/brand-guide-schema)** — structured brand-guide schema for LLMs, agents, and repeatable creative systems.
+- 🏢 **[Rosen Advertising](https://rosenadvertising.com/)** — US-facing legal marketing
+  agency focused on PPC, SEO, content systems, and growth infrastructure for law firms.
+- 🤖 **[AI Tools for Legal](https://github.com/RosenAdvertising)** — Practical AI
+  utilities for legal marketing strategy, workflow automation, and campaign operations.
+- 🧠 **[legal-ppc-skill](https://github.com/tobyrosen/legal-ppc-skill)** — Claude Skill
+  for legal PPC analysis, campaign review, and agency workflows.
+- 📐 **[brand-guide-schema](https://github.com/tobyrosen/brand-guide-schema)** —
+  structured brand-guide schema for LLMs, agents, and repeatable creative systems.
+- 📱 **[siftrate](https://github.com/tobyrosen/siftrate)** — mobile-first, zero-
+  dependency tool for rating piles of drafts, photos, take-homes, or other review items
+  into plain JSON.
+- 🌅 **[open-horizons-skill](https://github.com/tobyrosen/open-horizons-skill)** —
+  Claude Skill that adds pre-closure checks for research, capability scans, and gap
+  analysis.
+- 🎮 **[playgauntlet](https://github.com/tobyrosen/playgauntlet)** — gamified
+  retrieval-practice study app for exam prep, spaced recall, and explain-back grading.
+- 📨 **[dispatch-agent](https://github.com/tobyrosen/dispatch-agent)** — Claude Code
+  workflow for safely handing scoped tasks to non-Claude models and reviewing the
+  results.
+- ⛳ **[theteebox-golfviewer](https://github.com/tobyrosen/theteebox-golfviewer)** —
+  local open-source golf dashboard with live stream viewing and auto-refreshing
+  leaderboards.
 
 
 ## Connect
