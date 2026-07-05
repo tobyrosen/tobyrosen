@@ -18,6 +18,9 @@
   for legal PPC analysis, campaign review, and agency workflows.
 - 📐 **[brand-guide-schema](https://github.com/tobyrosen/brand-guide-schema)** —
   structured brand-guide schema for LLMs, agents, and repeatable creative systems.
+- 📨 **[dispatch-agent](https://github.com/tobyrosen/dispatch-agent)** — Claude Code
+  workflow for safely handing scoped tasks to non-Claude models and reviewing the
+  results.
 - 📱 **[siftrate](https://github.com/tobyrosen/siftrate)** — mobile-first, zero-
   dependency tool for rating piles of drafts, photos, take-homes, or other review items
   into plain JSON.
@@ -26,9 +29,6 @@
   analysis.
 - 🎮 **[playgauntlet](https://github.com/tobyrosen/playgauntlet)** — gamified
   retrieval-practice study app for exam prep, spaced recall, and explain-back grading.
-- 📨 **[dispatch-agent](https://github.com/tobyrosen/dispatch-agent)** — Claude Code
-  workflow for safely handing scoped tasks to non-Claude models and reviewing the
-  results.
 - ⛳ **[theteebox-golfviewer](https://github.com/tobyrosen/theteebox-golfviewer)** —
   local open-source golf dashboard with live stream viewing and auto-refreshing
   leaderboards.
