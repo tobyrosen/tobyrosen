@@ -2,7 +2,8 @@
 
 > Building practical AI systems for marketing, legal operations, publishing workflows, and the occasional weird golf thing.
 
-![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic&logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=claude&logoColor=white)
+![OpenCode](https://img.shields.io/badge/-OpenCode-000000?style=flat-square&logo=opencode&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Astro](https://img.shields.io/badge/-Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Google Ads](https://img.shields.io/badge/-Google%20Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
